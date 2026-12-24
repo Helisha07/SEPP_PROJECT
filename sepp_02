@@ -1,0 +1,174 @@
+# EXIM – Import Export Management System
+
+## 1. Project Introduction
+
+The Import Export Management System (EXIM) is a web-based application designed to simplify and manage the activities involved in international import and export businesses.
+
+The main purpose of this system is to provide a common platform where customers can submit their import or export requirements, communicate with the Admin, and track the progress of their requests.
+
+Instead of customers directly contacting different departments, the Admin will act as the central point of communication. The Admin will review customer requirements and assign them to the appropriate Import or Export Manager.
+
+The respective manager will then handle the business process and update the Admin about the progress. The Admin will communicate important updates to the customer.
+
+The system will also manage quotations, orders, invoices, shipments, payments and inventory records in one place.
+
+---
+
+## 2. Main Objectives
+
+The main objectives of this project are:
+
+1. To create a centralized platform for managing import and export activities.
+2. To allow customers to submit their import and export requirements online.
+3. To provide a communication channel between customers and Admin.
+4. To allow Admin to assign customer requirements to the appropriate manager.
+5. To simplify the management of quotations, orders and invoices.
+6. To maintain shipment and inventory records.
+7. To manage customer payments and business expenses.
+8. To provide a simple interface for monitoring business activities.
+
+---
+
+## 3. User Roles and Responsibilities
+
+The system will have five main user roles.
+
+### 3.1 Admin
+
+Admin will have control over the overall system and will act as the main connection between customers and managers.
+
+**Functionalities:**
+
+- Dashboard: View overall business activities, including customer requests, import orders, export orders and pending tasks.
+- User Management: Add, update and manage Import Managers, Export Managers and Accounts & Logistics Managers.
+- Customer Management: View customer details and manage customer accounts.
+- Customer Request Management: View and review all requests submitted by customers.
+- Request Assignment: Assign customer requirements to the appropriate Import or Export Manager.
+- Request Monitoring: Track the progress of assigned requests.
+- Communication Management: Receive updates from managers and communicate them to customers.
+- Master Management: Manage basic information such as products, countries, currencies and units.
+- Reports: View overall import, export, customer and financial reports.
+
+**Purpose:** Admin ensures that customer requirements reach the correct department and that the work is completed properly.
+
+### 3.2 Customer
+
+Customers will use the system to submit their requirements and receive updates from Admin.
+
+**Functionalities:**
+
+- Registration and Login: Create an account and securely access the system.
+- Customer Dashboard: View submitted requests and their current status.
+- Submit New Request: Submit a requirement for importing or exporting products.
+- Request Details: Provide product name, quantity, country, description and other necessary information.
+- My Requests: View previously submitted requests.
+- Request Tracking: Check whether a request is pending, assigned, processing or completed.
+- Communication: Send messages or additional information to Admin.
+- Document Access: View or download quotations, invoices and other documents shared by Admin.
+- Profile Management: Update personal and business information.
+
+**Purpose:** Customers can submit requirements without needing to visit the office or contact different departments individually.
+
+### 3.3 Export Manager
+
+The Export Manager will handle customer requirements related to exporting products to other countries.
+
+**Functionalities:**
+
+- Export Dashboard: View assigned export requests and ongoing export orders.
+- Assigned Requests: View customer requests assigned by Admin.
+- Request Details: Check product requirements, quantity, destination country and other details.
+- Quotation Management: Prepare and submit export quotations.
+- Sales Order Management: Create and manage confirmed export orders.
+- Invoice Management: Generate proforma and commercial invoices.
+- Packing List: Prepare packing list documents.
+- Shipment Management: Enter shipment and transportation details.
+- Export Tracking: Update the progress of export orders.
+- Status Updates: Send progress updates to Admin.
+
+**Purpose:** The Export Manager handles the complete export process, from receiving an assigned requirement to shipment and delivery.
+
+### 3.4 Import Manager
+
+The Import Manager will handle customer requirements related to importing products from other countries.
+
+**Functionalities:**
+
+- Import Dashboard: View assigned import requests and ongoing import orders.
+- Assigned Requests: View import requirements assigned by Admin.
+- Request Details: Check product details, required quantity and country of origin.
+- Supplier Management: Maintain supplier information.
+- Purchase Order Management: Create and manage purchase orders.
+- Import Order Management: Maintain import order details.
+- Supplier Invoice: Upload and manage supplier invoices.
+- Shipment Management: Enter import shipment details.
+- Customs Status: Maintain basic customs clearance status.
+- Goods Receipt: Record received goods and their quantities.
+- Status Updates: Send progress updates to Admin.
+
+**Purpose:** The Import Manager handles the purchasing and import process and keeps records of goods received from suppliers.
+
+### 3.5 Accounts & Logistics Manager
+
+This role will handle financial records and the transportation-related activities of the business.
+
+**Functionalities:**
+
+- Dashboard: View pending payments, invoices and shipment activities.
+- Invoice Management: View and maintain customer and supplier invoices.
+- Payment Management: Record customer payments and supplier payments.
+- Expense Management: Maintain business expenses.
+- Shipment Records: Maintain transportation and delivery information.
+- Inventory Management: Record stock inward and outward.
+- Stock Summary: View available stock and inventory records.
+- Payment Reports: View pending and completed payments.
+- Logistics Updates: Update delivery and shipment status.
+
+**Purpose:** This role ensures that financial transactions, inventory and logistics records are properly maintained.
+
+---
+
+## 4. Main Modules and Functionalities
+
+The system will be divided into six main modules.
+
+### Module 1: Dashboard
+
+The dashboard will provide a quick overview of the system.
+
+**Functionalities:**
+
+- Total customers.
+- Total import requests.
+- Total export requests.
+- Pending customer requests.
+- Assigned requests.
+- Completed orders.
+- Pending payments.
+- Shipment status.
+
+**What it does:**
+
+It displays important business information in one place using summary cards, tables and simple charts. Each user will see information according to their role.
+
+### Module 2: Customer Request & Communication Management
+
+This is one of the most important modules of the project.
+
+It connects customers with Admin and allows Admin to distribute work among the appropriate managers.
+
+**Functionalities:**
+
+- Customer request submission.
+- Import or export request selection.
+- Product and quantity details.
+- Request review by Admin.
+- Request assignment to Import or Export Manager.
+- Request status updates.
+- Customer communication.
+- Manager-to-Admin updates.
+- Request history.
+
+**What it does:**
+
+When a customer submits a requirement, it first reaches Admin. Admin checks the requirement and assigns it
