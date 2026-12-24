@@ -1,0 +1,227 @@
+# SEPP PROJECT
+## EXIM – Import Export Management System
+### Work Distribution Among Three Team Members
+
+The project will be divided among three members according to different sections of the system. Each member will be responsible for designing and developing their assigned pages and functionalities using HTML, CSS and JavaScript initially, followed by backend and database integration.
+
+The work is divided in a way that each member can independently develop their section while all three sections work together as one complete system.
+
+---
+
+# MEMBER 1 – Login, Home Page & Admin Panel
+
+### 1. Login & Authentication
+
+This section will handle user access to the system. All users will log in through a common login page.
+
+**Pages and Functionalities:**
+
+- Login Page – Allows users to enter their email/username and password.
+- Forgot Password – Helps users recover their account access.
+- Change Password – Allows users to update their password.
+- Logout – Securely ends the current session.
+
+### 2. Home Page
+
+The home page will be the first page users see when they visit the website.
+
+**Functionalities:**
+
+- Introduction to the EXIM system.
+- Brief information about import and export services.
+- About Us section.
+- Services section.
+- Contact Us section.
+- Login and Register buttons.
+- Navigation menu.
+
+**Purpose:** To introduce the system and provide visitors with basic information before they log in.
+
+### 3. Admin Panel
+
+Admin will manage the overall system and act as the main connection between customers and managers.
+
+**Pages and Functionalities:**
+
+| Page | Functionality |
+|---|---|
+| Admin Dashboard | Displays total customers, import/export requests, pending tasks and completed orders. |
+| User Management | Add, edit and manage managers and their accounts. |
+| Customer Management | View and manage registered customer details. |
+| Customer Requests | View all requests submitted by customers. |
+| Request Assignment | Assign customer requests to the Import or Export Manager. |
+| Master Management | Manage product, country, currency and unit information. |
+| Reports | View overall business reports. |
+| Communication Management | Receive manager updates and communicate with customers. |
+
+**Main Responsibility:** Managing user access, reviewing customer requests and assigning work to the appropriate manager.
+
+---
+
+# MEMBER 2 – Import & Export Manager
+
+This section will handle the main import and export business operations. The respective manager will receive assigned customer requests from Admin and process them.
+
+### 1. Import Management
+
+The Import Manager will handle customer requirements related to purchasing and importing products from other countries.
+
+**Pages and Functionalities:**
+
+| Page | Functionality |
+|---|---|
+| Import Dashboard | Displays assigned import requests and ongoing import activities. |
+| Assigned Requests | Shows import requests assigned by Admin. |
+| Request Details | Displays product, quantity, country and customer information. |
+| Supplier Management | Add and manage supplier details. |
+| Purchase Orders | Create and manage purchase orders. |
+| Import Orders | Maintain import order details and status. |
+| Supplier Invoices | Upload and manage supplier invoices. |
+| Import Tracking | Update import shipment and customs status. |
+| Goods Receipt | Record details of received products. |
+
+### 2. Export Management
+
+The Export Manager will handle customer requirements related to exporting products to other countries.
+
+**Pages and Functionalities:**
+
+| Page | Functionality |
+|---|---|
+| Export Dashboard | Displays assigned export requests and ongoing export activities. |
+| Assigned Requests | Shows export requests assigned by Admin. |
+| Request Details | Displays customer and product requirements. |
+| Quotations | Prepare and manage export quotations. |
+| Sales Orders | Create and manage confirmed export orders. |
+| Proforma Invoice | Generate preliminary invoices for customers. |
+| Commercial Invoice | Maintain final export invoice details. |
+| Packing List | Prepare product packaging and quantity details. |
+| Export Shipments | Maintain shipment and transportation details. |
+| Export Tracking | Update the progress of export orders. |
+
+**Main Responsibility:** Processing import and export requests, managing orders and maintaining the necessary business documents.
+
+---
+
+# MEMBER 3 – Customer, Order & Logistics Management
+
+This section will handle customer-side activities, order submission and logistics operations.
+
+### 1. Customer Panel
+
+Customers will use this section to submit their requirements and check the progress of their requests.
+
+**Pages and Functionalities:**
+
+| Page | Functionality |
+|---|---|
+| Customer Dashboard | Displays submitted requests, ongoing orders and their status. |
+| Customer Registration | Allows new customers to create an account. |
+| Customer Profile | Allows customers to manage their personal and business details. |
+| Submit New Request | Allows customers to submit import or export requirements. |
+| My Requests | Displays all requests submitted by the customer. |
+| Request Details | Shows complete information about a particular request. |
+| Request Tracking | Allows customers to check the current status of their requests. |
+| Communication | Allows customers to send messages and information to Admin. |
+| Document Access | Allows customers to view or download shared quotations and invoices. |
+
+### 2. Customer Order Management
+
+This section will manage customer orders after their requirements have been reviewed and processed.
+
+**Functionalities:**
+
+- View quotations shared by the company.
+- View quotation details.
+- Accept or reject quotations.
+- View confirmed orders.
+- Check order details.
+- View order progress.
+- Access invoices and related documents.
+- Track order completion.
+
+**Purpose:** To make it easier for customers to manage their requirements and orders through their own account.
+
+### 3. Logistics Management
+
+The Logistics Manager will handle shipment, transportation and delivery-related activities.
+
+**Pages and Functionalities:**
+
+| Page | Functionality |
+|---|---|
+| Logistics Dashboard | Displays shipment and delivery summaries. |
+| Shipment Management | View and manage import/export shipments. |
+| Shipment Details | Maintain shipment and container information. |
+| Transportation Management | Record transportation details. |
+| Inventory Management | Maintain available stock records. |
+| Stock Inward | Record newly received products. |
+| Stock Outward | Record products dispatched from inventory. |
+| Delivery Management | Update delivery information and status. |
+| Delivery Confirmation | Record whether goods have been delivered. |
+
+**Main Responsibility:** Managing customer-side order activities and handling the movement, storage and delivery of goods.
+
+---
+
+# COMMON RESPONSIBILITIES
+
+Although each member has separate modules, some activities will be completed together.
+
+| Activity | Responsibility |
+|---|---|
+| Database Design | All Members |
+| Frontend Design | Individual Members |
+| HTML & CSS Development | Individual Members |
+| Backend Development | Individual Members |
+| Database Integration | All Members |
+| Website Integration | All Members |
+| Testing | All Members |
+| Documentation | All Members |
+| Final Presentation | All Members |
+
+---
+
+# PROJECT WORKFLOW
+
+The complete system will follow this process:
+
+1. Customer visits the website and registers an account.
+2. Customer logs in and submits an import or export requirement.
+3. The request is received by Admin.
+4. Admin reviews the request and assigns it to the appropriate Import or Export Manager.
+5. The manager processes the request and prepares a quotation.
+6. Admin communicates the quotation and updates to the customer.
+7. Customer reviews and accepts the quotation.
+8. The order is confirmed and the respective manager continues processing it.
+9. Logistics Manager handles shipment, transportation and delivery.
+10. Customer can track the order and view relevant documents.
+11. The order is completed and its records are maintained in the system.
+
+---
+
+# FINAL WORK DISTRIBUTION SUMMARY
+
+| Member | Assigned Section | Main Responsibilities |
+|---|---|---|
+| Member 1 | Login, Home Page & Admin | Authentication, user management, customer requests and request assignment. |
+| Member 2 | Import & Export Management | Import orders, export orders, quotations, invoices and shipment records. |
+| Member 3 | Customer, Orders & Logistics | Customer portal, order management, inventory, transportation and delivery. |
+
+**Total Team Members: 3**
+
+**Project Name:** EXIM – Import Export Management System
+
+**Project Type:** Web-Based Application
+
+**Initial Development:** HTML, CSS and JavaScript
+
+**Backend & Database:** To be integrated after the frontend design is completed.
+
+---
+
+## Conclusion
+
+The project has been divided into three main sections so that every team member has a clear area of responsibility. Member 1 will manage the website's entry point and administrative activities, Member 2 will handle the main import and export operations, and Member 3 will manage customer activities, orders and logistics.
+
+All three sections will be connected to form one complete Import Export Management System. This division will make development and testing easier while ensuring that all important business activities are covered.
