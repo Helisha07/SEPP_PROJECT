@@ -1,0 +1,25 @@
+customer:
+home page -> sign up/log in
+already a customer? -> id, password to track the order which was given by customer service
+first time customer?:
+form:
+requirement for first time ordering
+their company name
+with which company they want to work with
+what is their business about?
+thier products
+what their products do?
+view sellers and buyers
+
+order status:
+request pending/ accepted?
+resend the order request
+
+inquiry with customer care employee for their order
+contact with customer service through call/email/sms
+
+customer service:
+according to thier products suggesting them buyers for thier products or sellers for their products's raw material(optional)
+
+order delay?
+check with import export manager's database or ask them about thier allocated customer 
