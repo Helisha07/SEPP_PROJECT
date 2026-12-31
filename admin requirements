@@ -1,0 +1,314 @@
+Certainly! Below is the **Admin Module – Functional Requirements** written in the same format as your ATM example, with requirement IDs, descriptions, inputs, outputs and processing.
+
+# Admin Module – Functional Requirements
+
+## R.1: Admin Login
+
+**Description:**  
+The Admin Login function allows the administrator to securely access the system using valid login credentials. The system verifies the entered username and password and grants access to the Admin Dashboard if the credentials are correct.
+
+### R.1.1: Enter Login Credentials
+- **Input:** Admin enters username and password.
+- **Output:** Login credentials are submitted for verification.
+
+### R.1.2: Verify Login Credentials
+- **Input:** Entered username and password.
+- **Processing:** The system checks whether the credentials match the registered Admin account.
+- **Output:** Admin Dashboard is displayed if credentials are valid; otherwise, an error message is displayed.
+
+---
+
+## R.2: View Overall Company Activities
+
+**Description:**  
+This function allows the Admin to monitor the overall activities of the company, including customer registrations, import and export orders, employee activities and business transactions.
+
+### R.2.1: Open Company Overview
+- **Input:** Admin selects the Company Overview option.
+- **Output:** Overall company activity dashboard is displayed.
+
+### R.2.2: View Activity Details
+- **Input:** Admin selects a particular activity or department.
+- **Processing:** The system retrieves the relevant activity information.
+- **Output:** Selected department or activity details are displayed.
+
+---
+
+## R.3: Manage Employee Accounts
+
+**Description:**  
+This function allows the Admin to create, update, view and manage employee accounts for different departments.
+
+### R.3.1: View Employee Accounts
+- **Input:** Admin selects Manage Employees.
+- **Output:** List of registered employee accounts is displayed.
+
+### R.3.2: Add Employee Account
+- **Input:** Employee name, contact details, department and other required information.
+- **Processing:** The system validates the entered information and creates a new employee account.
+- **Output:** New employee account is created successfully or an error message is displayed.
+
+### R.3.3: Update Employee Details
+- **Input:** Admin selects an employee and modifies the required details.
+- **Processing:** The system validates and saves the updated information.
+- **Output:** Updated employee details are displayed.
+
+### R.3.4: Activate or Deactivate Employee Account
+- **Input:** Admin selects an employee account and chooses Activate or Deactivate.
+- **Processing:** The system updates the employee account status.
+- **Output:** Employee account status is updated.
+
+---
+
+## R.4: Assign Employee Roles and Departments
+
+**Description:**  
+This function allows the Admin to assign appropriate roles and departments to employees according to their responsibilities.
+
+### R.4.1: Select Employee
+- **Input:** Admin selects an employee from the employee list.
+- **Output:** Selected employee details are displayed.
+
+### R.4.2: Assign Department and Role
+- **Input:** Admin selects a department and assigns an employee role.
+- **Processing:** The system saves the assigned department and role.
+- **Output:** Employee role and department are updated.
+
+---
+
+## R.5: Generate and Provide Employee Login Credentials
+
+**Description:**  
+This function allows the Admin to create login credentials for newly registered employees so that they can access their respective departmental dashboards.
+
+### R.5.1: Select Employee Account
+- **Input:** Admin selects an employee account.
+- **Output:** Employee account details are displayed.
+
+### R.5.2: Generate Login Credentials
+- **Input:** Admin enters or generates a username and password.
+- **Processing:** The system validates and saves the credentials.
+- **Output:** Employee login credentials are generated successfully.
+
+---
+
+## R.6: Manage Customer Registrations
+
+**Description:**  
+This function allows the Admin to review customer registration requests and verify the information submitted by customers.
+
+### R.6.1: View Customer Registration Requests
+- **Input:** Admin selects Customer Registrations.
+- **Output:** List of customer registration requests is displayed.
+
+### R.6.2: Verify Customer Information
+- **Input:** Admin selects a customer registration request.
+- **Processing:** The system displays the submitted customer details for verification.
+- **Output:** Customer information is displayed.
+
+### R.6.3: Approve or Reject Customer Registration
+- **Input:** Admin selects Approve or Reject.
+- **Processing:** The system updates the registration status.
+- **Output:** Customer registration is approved or rejected.
+
+---
+
+## R.7: Manage Customer Accounts
+
+**Description:**  
+This function allows the Admin to view and manage registered customer accounts.
+
+### R.7.1: View Customer Accounts
+- **Input:** Admin selects Manage Customers.
+- **Output:** List of registered customer accounts is displayed.
+
+### R.7.2: Update Customer Account
+- **Input:** Admin selects a customer and modifies the required information.
+- **Processing:** The system validates and saves the updated details.
+- **Output:** Updated customer account information is displayed.
+
+### R.7.3: Activate or Deactivate Customer Account
+- **Input:** Admin selects a customer account and chooses Activate or Deactivate.
+- **Processing:** The system updates the account status.
+- **Output:** Customer account status is updated.
+
+---
+
+## R.8: Manage Customer Orders
+
+**Description:**  
+This function allows the Admin to view customer orders and check their details before forwarding them to the respective Import or Export Manager.
+
+### R.8.1: View Customer Orders
+- **Input:** Admin selects Manage Orders.
+- **Output:** List of customer orders is displayed.
+
+### R.8.2: View Order Details
+- **Input:** Admin selects a particular order.
+- **Output:** Selected order details are displayed.
+
+### R.8.3: Approve or Reject Customer Orders
+- **Input:** Admin selects Approve or Reject.
+- **Processing:** The system updates the order status according to the Admin's decision.
+- **Output:** Order is approved or rejected.
+
+### R.8.4: Forward Approved Orders
+- **Input:** Admin selects an approved order and the appropriate department.
+- **Processing:** The system forwards the order to the Import or Export Manager.
+- **Output:** Order is forwarded to the selected manager.
+
+---
+
+## R.9: Monitor Order Status
+
+**Description:**  
+This function allows the Admin to monitor the progress of customer orders handled by the Import and Export departments.
+
+### R.9.1: View Order Status
+- **Input:** Admin selects Order Monitoring.
+- **Output:** List of orders with their current statuses is displayed.
+
+### R.9.2: Check Individual Order Progress
+- **Input:** Admin selects a particular order.
+- **Processing:** The system retrieves the latest available order information.
+- **Output:** Current order progress and status are displayed.
+
+---
+
+## R.10: Receive Departmental Notifications
+
+**Description:**  
+This function allows the Admin to receive notifications from different departments regarding important activities, order updates and issues requiring administrative attention.
+
+### R.10.1: View Notifications
+- **Input:** Admin selects Notifications.
+- **Output:** List of received notifications is displayed.
+
+### R.10.2: Open Notification
+- **Input:** Admin selects a particular notification.
+- **Output:** Detailed notification information is displayed.
+
+---
+
+## R.11: Manage Escalated Customer Complaints
+
+**Description:**  
+This function allows the Admin to review and manage customer complaints that require administrative attention.
+
+### R.11.1: View Customer Complaints
+- **Input:** Admin selects Customer Complaints.
+- **Output:** List of submitted or escalated complaints is displayed.
+
+### R.11.2: Review Complaint Details
+- **Input:** Admin selects a particular complaint.
+- **Output:** Complaint description and related customer information are displayed.
+
+### R.11.3: Resolve or Reject Complaint
+- **Input:** Admin selects an appropriate decision.
+- **Processing:** The system updates the complaint status according to the Admin's decision.
+- **Output:** Complaint resolution status is displayed.
+
+---
+
+## R.12: Approve or Reject Refund and Compensation Requests
+
+**Description:**  
+This function allows the Admin to review refund and compensation requests submitted by customers and make an appropriate decision.
+
+### R.12.1: View Refund and Compensation Requests
+- **Input:** Admin selects Refund and Compensation Requests.
+- **Output:** List of pending requests is displayed.
+
+### R.12.2: Review Request Details
+- **Input:** Admin selects a particular refund or compensation request.
+- **Output:** Request details and related order information are displayed.
+
+### R.12.3: Approve or Reject Request
+- **Input:** Admin selects Approve or Reject.
+- **Processing:** The system updates the request status according to the Admin's decision.
+- **Output:** Refund or compensation request is approved or rejected.
+
+---
+
+## R.13: View Departmental Reports
+
+**Description:**  
+This function allows the Admin to view reports generated by different departments to monitor their performance and activities.
+
+### R.13.1: Select Department
+- **Input:** Admin selects a department.
+- **Output:** Available departmental reports are displayed.
+
+### R.13.2: View Departmental Report
+- **Input:** Admin selects a particular report.
+- **Processing:** The system retrieves the selected report information.
+- **Output:** Departmental report is displayed.
+
+---
+
+## R.14: View Company Financial Overview
+
+**Description:**  
+This function allows the Admin to view the company's overall financial information, including revenue, expenses and transaction summaries, without requiring a separate Finance Manager role.
+
+### R.14.1: Open Financial Overview
+- **Input:** Admin selects Financial Overview.
+- **Output:** Company financial summary is displayed.
+
+### R.14.2: View Financial Details
+- **Input:** Admin selects a particular financial category.
+- **Processing:** The system retrieves the relevant financial information.
+- **Output:** Selected financial details are displayed.
+
+---
+
+## R.15: View Customer-wise and Country-wise Business Statistics
+
+**Description:**  
+This function allows the Admin to analyse company business activities based on customers and countries involved in import and export transactions.
+
+### R.15.1: Select Statistics Category
+- **Input:** Admin selects Customer-wise or Country-wise Statistics.
+- **Output:** Relevant statistics category is displayed.
+
+### R.15.2: View Business Statistics
+- **Input:** Admin selects a customer or country.
+- **Processing:** The system retrieves the related business data.
+- **Output:** Customer-wise or country-wise business statistics are displayed.
+
+---
+
+## R.16: Manage Admin Profile and Account Settings
+
+**Description:**  
+This function allows the Admin to view and update personal profile information and account settings.
+
+### R.16.1: View Admin Profile
+- **Input:** Admin selects My Profile.
+- **Output:** Admin profile information is displayed.
+
+### R.16.2: Update Admin Profile
+- **Input:** Admin modifies the required profile information.
+- **Processing:** The system validates and saves the updated information.
+- **Output:** Updated Admin profile is displayed.
+
+### R.16.3: Change Password
+- **Input:** Admin enters the current password and new password.
+- **Processing:** The system verifies the current password and saves the new password.
+- **Output:** Password is changed successfully or an error message is displayed.
+
+---
+
+## R.17: Admin Logout
+
+**Description:**  
+This function allows the Admin to securely exit the system after completing administrative activities.
+
+### R.17.1: Select Logout
+- **Input:** Admin selects the Logout option.
+- **Processing:** The system terminates the Admin session.
+- **Output:** Admin is redirected to the Login page.
+
+---
+
+**Note for your project documentation:** These requirements describe the intended Admin module functionality. Some operations may be demonstrated using sample data in your current website prototype rather than a live database.
